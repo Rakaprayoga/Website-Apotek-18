@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Navbar (Navigation Bar) dengan Bootstrap</title>
+	<link href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.4.1/css/bootstrap.min.css" rel="stylesheet">
+	<link href="projectstyle.css" rel="stylesheet">
+</head>
+<body>
+	<nav class="navbar navbar-inverse">
+		<div class="container">
+		<div class="navbar-header">
+			<button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+			<span class="sr-only">Toggle Nav</span>
+			<span class="icon-bar"></span>
+			<span class="icon-bar"></span>
+			<span class="icon-bar"></span>
+			</button>
+			<a class="navbar-brand" href="#">Apotek 18</a>
+		</div>
+		<div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+			<ul class="nav navbar-nav">
+			<li><a href="index.html">Home</a></li>
+			<li><a href="artikel.html">Artikel</a></li>
+			<li><a href="tentang-kami.html">Tentang Kami</a></li>
+			<li><a href="hubungi-kami.html">Kontak</a></li>
+			<li class="dropdown">
+				<a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Produk<span class="caret"></span></a>
+				<ul class="dropdown-menu">
+				<li><a href="generik.html">Generik</a></li>
+				<li><a href="etikal.html">Etikal</a></li>
+				<li><a href="otc.html">Otc</a></li>
+				<li><a href="baby-shop.html">Baby shop</a></li>
+				</ul>
+			</li>
+			</ul>
+		</div>
+		</div>
+	</nav>
+		<div class="container">
+			<div class="row">
+				<div class="col-md-12">
+					<img src="image/geerd.jpg" alt="artikel">
+				</div>
+			</div>
+		</div>
+		<div class="container">
+			<div class="row">
+				<div class="col-md-12">
+					<h4> Cara Mencegah Gerd dan Maag </h4>
+						<p> GERD maupun maag merupakan kondisi yang sama-sama bisa dicegah. Cara paling mudahnya adalah dengan menerapkan gaya hidup sehat. Selain itu, Anda juga dapat melakukan hal-hal di bawah ini: </p>
+						<ul>
+						<li> Makan dengan tertib, tidak terlambat</li>
+						<li> Menghindari makan dalam porsi besar</li>
+						<li> Tidak terburu-buru saat makan</li>
+						<li> Menghindari berbaring setelah makan</li>
+						<li> Menjaga berat badan agar tetap stabil</li>
+						<li> Menghindari kebiasaan merokok dan mengonsumsi alkohol</li>
+						<li> Menghindari makanan yang bisa mengiritasi perut, seperti makanan berlemak, pedas, asam, atau obat anti inflamasi non steroid (OAINS) seperti aspirin dan ibuprofen. </li>
+						</ul>
+					</div>
+				</div>
+			</div>
+
+		<h1 class="heading-bold">Related Post </h1>
+				
+		<div class="container">
+			<div class="row">
+				<div class="col-md-4">
+					<img src="image/diet-2.jpg" alt="artikel">
+					<h1 class="heading-bold"> Cara Menurunkan Berat Badan Dengan Diet </h1>
+					<a href="artikel-2.html" class="btn btn-outline-biru"> Read more </a>
+				</div>
+				<div class="col-md-4"> </div>
+				<div class="col-md-4">
+					<img src="image/geerd-2.jpg" alt="artikel">
+					<h1 class="heading-bold"> Cara Mengatasi Bersin Secara Alami </h1>
+					<a href="artikel-3.html" class="btn btn-outline-biru"> Read more </a>
+				</div>
+			</div>
+		</div>
+		<br>
+
+		<div class="container">
+    		<div class="row">
+    			<div class="col-md-4">
+    				<h3> Sumatra Utara - Binjai </h3>
+    					<span class="glyphicon glyphicon-map-marker" aria-hidden="true"></span> Jalan soekarno hatta 18,5 kecamatan Binjai Timur,kel.tunggorono
+    			</div>
+    			<div class="col-md-4">
+    				<h3> Kontak Kami </h3>
+    				<span class="glyphicon glyphicon-earphone" aria-hidden="true"></span> 083896887875
+    			</div>
+    			<div class="col-md-4">
+    				<h3> Hubungi Kami </h3>
+    					<img src="image/ig.jpg" alt="instagram" width="20"><a href="https://instagram.com"> instagram</a>
+    			</div>
+    		</div>
+    	</div>
+    		<footer class="footer">
+        <div class="container text-center">
+            <p>
+                © 2026 Apotek 18. Semua Hak Dilindungi.
+            </p>
+        </div>
+    </footer>
+
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.4.1/js/bootstrap.min.js"></script>
+</body>
+</html>
